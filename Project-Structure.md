@@ -1,7 +1,5 @@
 # FinanceFlow - Complete Documentation
 
-![FinanceFlow Banner](https://via.placeholder.com/1200x400?text=FinanceFlow+Supabase+Powered)
-
 ## 📂 Project Structure
 ```tree
 financeflow/
