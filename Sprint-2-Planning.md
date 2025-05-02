@@ -11,9 +11,9 @@ This document defines the second sprint for the FinanceFlow project, building on
 - **Sprint Duration:** 5 days  
 - **Start Date:** 1st of May, 2025  
 - **End Date:** 5th of May, 2025  
-- **Product Owner:** [Your Name]  
-- **Scrum Master:** [Scrum Master's Name]  
-- **Development Team Members:** [Front-End Dev Name], [Back-End Dev Name], [QA Name]
+- **Product Owner:** Thusitha Jayalath  
+- **Scrum Master:** Thusitha Jayalath]  
+- **Development Team Members:** Thusitha Jayalath,Harshanya Yoganathan , Mirdula Prashanthi , Zaahid Ahmad
 
 ---
 
