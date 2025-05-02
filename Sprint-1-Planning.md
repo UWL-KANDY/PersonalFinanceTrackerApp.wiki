@@ -12,7 +12,7 @@ This document outlines the process and goals for Sprint Planning for the Finance
 - **Start Date:** 26th of April, 2025  
 - **End Date:** 30th of April, 2025  
 - **Product Owner:** Thusitha Jayalath  
-- **Scrum Master:** Thusitha Jayalath]  
+- **Scrum Master:** Thusitha Jayalath
 - **Development Team Members:** Thusitha Jayalath,Harshanya Yoganathan , Mirdula Prashanthi , Zaahid Ahmad
 
 ---
