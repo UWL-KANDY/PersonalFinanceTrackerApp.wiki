@@ -9,7 +9,7 @@
 | Transactions     | Filter Transactions    | As a user, I want to filter my transactions so that I can find specific entries. | - Filter by type (income/expense)<br>- Filter by category<br>- Search by name<br>- Date range selector |
 | Budgets          | Create Budget          | As a user, I want to set spending limits so that I can control my expenses. | - Category dropdown<br>- Amount input<br>- Period selection (weekly/monthly)<br>- Progress visualization |
 
-## 🚀 Sprint Breakdown
+## Sprint Breakdown
 
 ### Sprint 1 – Core Functionality
 
