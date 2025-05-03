@@ -2,10 +2,17 @@
 
 ## User Story Estimation
 
-Estimations are done using story points which reflect the effort required to complete a user story. This effort includes coding, testing, and resolving dependencies. Estimations often use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) or T-Shirt sizes (XS, S, M, L, XL). 
+In GitHub Projects (especially when used for Agile or Scrum-style project management), **XL, L, M, S, and XS** are typically size estimates or story points used to indicate the complexity, effort, or time required to complete a task or ticket. They are often visualized as T-shirt sizes and serve as an abstraction to help with planning and workload distribution.
 
-We employed T-shirt sizes to reflect the effort and complexity involved in completing a user story.  
-This method helps in understanding the relative effort compared to other tasks.
+| **Size** | **Meaning**      |
+|----------|------------------|
+| XS       | Extra Small      |
+| S        | Small            |
+| M        | Medium           |
+| L        | Large            |
+| XL       | Extra Large      |
+
+These estimations help the team understand relative effort and compare the scope of tasks quickly without getting into exact time tracking.
 
 ---
 
